@@ -12,6 +12,14 @@ the build commands.
 > Front-end only. Projects, testimonials, awards, articles and job listings are
 > sample content in `src/data/*`. There is no CMS, form backend or authentication.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## The problem
 
 A construction firm wins work on the strength of past projects, but its site is
